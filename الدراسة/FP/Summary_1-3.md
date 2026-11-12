@@ -1,4 +1,4 @@
-# Haskell Quick Summary (Week 1 to 2)
+# Haskell Quick Summary (Week 1 to 3)
 
 ## 1. Types & Errors
 * **Type Safety:** Haskell is strict. Comparing different types gives a **Type Error** (Example: `False == 'c'`).
