@@ -1,56 +1,5 @@
 # Week 1 | ملخص العملي
 
-## ١. من وصف المسألة إلى ERD
-
-استخرج الكيانات وصفاتها، ثم اسأل عن عدد الارتباطات من الجهتين. في هذا التمرين، لكل مادة محاضر واحد، ويمكن للمحاضر تدريس عدة مواد. الطالب يسجّل في عدة مواد، والمادة تقبل عدة طلاب.
-
-| العلاقة | تطبيقها في الجداول |
-|---|---|
-| المحاضر والمادة **1:N** | ضع `lecturer_id` مفتاحًا أجنبيًا في `Module`. |
-| الطالب والمادة **M:N** | أنشئ جدولًا وسيطًا `Enrollment` بمفتاحين أجنبيين، `student_id` و`module_id`. يمكن أن يكون الزوج مفتاح الجدول الأساسي. |
-| الطالب والملف الشخصي **1:1** | مفتاح أجنبي مع `UNIQUE` يفرض ارتباطًا واحدًا كحد أقصى. أضف `NOT NULL` إذا كان المرجع إلزاميًا في هذا الطرف. |
-
-في رسم **Crow’s Foot**، الدائرة تعني صفرًا، والخط واحدًا، والشوكة عدة. اقرأ رموز الطرف المقابل لتعرف كم سجلًا منه يمكن ربطه بسجل واحد من طرفك.
-
-## ٢. حوّل النموذج إلى JDL
-
-اختر وضع **JDL ERD (mermaidjs)** في Instate، ثم الصق الكود وشاهد الرسم.
-
-```jdl
-enum StudentStatus {
-  ACTIVE, INACTIVE
-}
-
-entity Student {
-  name String required minlength(2) maxlength(80),
-  email String required unique,
-  status StudentStatus required
-}
-
-entity Lecturer {
-  name String required
-}
-
-entity Module {
-  title String required,
-  credits Integer min(1) max(60)
-}
-
-relationship ManyToOne {
-  Module{lecturer required} to Lecturer
-}
-
-relationship ManyToMany {
-  Student{modules} to Module{students}
-}
-```
-
-- **الأنواع والقيود** — `String` للنص، و`Integer` للأعداد الصحيحة، و`LocalDate` للتاريخ، و`BigDecimal` للقيم العشرية الدقيقة. `required` يجعل الحقل إلزاميًا، و`unique` يمنع التكرار. `minlength` و`maxlength` لطول النص، و`min` و`max` للحدود العددية. حقل `status` يأخذ إحدى القيم المعرّفة في `StudentStatus`.
-- **الاتجاه** — `Module{lecturer required} to Lecturer` يتيح الوصول من المادة إلى محاضرها. وفي `ManyToMany` سمّينا الحقلين `modules` و`students`، لذلك يمكن التنقّل في الاتجاهين.
-- **تحقّق من الرسم** — يظهر **ثلاثة كيانات** وعلاقتان بين الكيانات. يظهر `StudentStatus` كنوع تعداد، وقد يرسمه المحرر بجانب الكيانات.
-
----
-
 # Week 1 | Practical summary
 
 ## 1. Turn the requirements into an ERD
