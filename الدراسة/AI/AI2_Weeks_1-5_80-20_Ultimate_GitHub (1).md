@@ -429,6 +429,11 @@ The area/integral must give valid probabilities.
 ------------------------------------------------------------------------
 
 ## 🟠 10. Core distributions
+• Bernoulli: تجربة واحدة (\(x \in \{0, 1\}\)).
+• Binomial: عدد النجاحات في \(n\) محاولة (\(k \in \{0, 1, \dots, n\}\)).
+• Geometric: عدد المحاولات حتى أول نجاح (\(k \in \{1, 2, \dots, \infty\}\)).
+• Uniform: مستطيل مسطح ارتفاعه \(\frac{1}{b-a}\) (\(a \le x \le b\)).
+• Gaussian: جرس مركزه \(\mu \) وعرضه \(\sigma ^{2}\) (\(-\infty < x < \infty\)).
 
 ### Bernoulli
 
