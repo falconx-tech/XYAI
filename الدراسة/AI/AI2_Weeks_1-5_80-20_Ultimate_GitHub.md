@@ -1,7 +1,4 @@
-# 🧠 AI2 Weeks 1–5 — The 80/20 Ultimate Exam Playbook
-
-> **Mission:** Learn the smallest high-value core that gives the biggest
-> exam return.
+# 🧠 AI2 Weeks 1–5 
 >
 > This is **not** a slide-by-slide rewrite. It is a high-yield map of
 > the important taught theory from: `W1-Prob`, `W1-MLE+MLL`, `W2-IT`,
@@ -15,7 +12,7 @@
 
 ------------------------------------------------------------------------
 
-## 🎯 The 80/20 Rule
+## 🎯 The Amazing Rule
 
 Use three levels:
 
