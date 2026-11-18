@@ -1,4 +1,4 @@
-# 🧠🎮 AI2 Weeks 1–5 — The Friendly 70% Mission
+# 🧠🎮 AI2 Weeks 1–5
 
 > **Goal:** I am not trying to become a professor.  
 > I want the **important 20%** that gives me the biggest exam return.  
