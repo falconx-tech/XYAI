@@ -93,9 +93,9 @@ a group of outcomes   → Event
 reverse the condition  → Bayes
 nothing changes        → Independence
 number from randomness → Random Variable
-discrete probabilities → PMF
-continuous density     → PDF
-"up to x"              → CDF
+discrete probabilities → PMF (PMF (بـ Pـرتقالة): برتقالة مقطعة بسكين إلى شرائح متقطعة ومنفصلة عن بعضها تماماً.)
+continuous density     → PDF (PDF (بـ Pـدلة): بدلة غوص ضيقة تلتصق بالجسم بـ كثافة مستمرة بلا أي فراغات هواء.   )
+"up to x"              → CDF (CDF (بـ Cـلاب): كلاب شرسة تحاصرك وتمنعك من التقدم، صارخة: "قف عند هذا الحد Up to x!"   )
 remove a variable      → Marginalise
 average                → Expectation
 spread                 → Variance
