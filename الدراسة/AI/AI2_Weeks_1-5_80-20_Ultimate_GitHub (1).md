@@ -1,4 +1,4 @@
-# 🧠 AI2 Weeks 1–5 — The 80/20 Ultimate Exam Playbook
+# 🧠 AI2 Weeks 1–5
 
 > **Mission:** Learn the smallest high-value core that gives the biggest
 > exam return.
@@ -15,7 +15,7 @@
 
 ------------------------------------------------------------------------
 
-## 🎯 The 80/20 Rule
+## 🎯 The Brilliant Rule
 
 Use three levels:
 
