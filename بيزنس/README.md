@@ -4,9 +4,9 @@
 
 ### كل فكرة كبيرة بدت بجملة: *"طيب ليش ما نسويها؟"*
 
-![الطاقة](https://img.shields.io/badge/الطاقة-%F0%9F%94%A5%20مولّعة-ff4757?style=for-the-badge)
-![المود](https://img.shields.io/badge/المود-نبني%20مو%20نتفرّج-7c4dff?style=for-the-badge)
-![الحالة](https://img.shields.io/badge/الأفكار-مفتوحة-00c853?style=for-the-badge)
+![Energy](https://img.shields.io/badge/ENERGY-%F0%9F%94%A5%20ON%20FIRE-ff4757?style=for-the-badge)
+![Mode](https://img.shields.io/badge/MODE-BUILDERS%20NOT%20WATCHERS-7c4dff?style=for-the-badge)
+![Ideas](https://img.shields.io/badge/IDEAS-OPEN-00c853?style=for-the-badge)
 
 **[💡 ارمِ فكرة الحين](../../../issues/new?template=idea.yml)** &nbsp;•&nbsp; **[🧠 سجّل مهارة تطوّرها](../../../issues/new?template=skill.yml)** &nbsp;•&nbsp; **[📋 شوف كل الأفكار](../../../issues)**
 
