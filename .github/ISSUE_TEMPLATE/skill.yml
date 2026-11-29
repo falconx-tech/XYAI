@@ -1,0 +1,30 @@
+name: 🧠 موهبة أطوّرها
+description: سجّل مهارة تشتغل عليها… والفريق يتابعك
+title: "🧠 "
+body:
+  - type: input
+    id: skill
+    attributes:
+      label: 🎯 وش المهارة؟
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 🚀 كيف بتخدم البزنس؟
+  - type: checkboxes
+    id: plan
+    attributes:
+      label: 🗓️ خطتي
+      options:
+        - label: ساعة يومياً لمدة أسبوع
+        - label: أطبّقها على فكرة من لوحة الأفكار
+        - label: أعرض النتيجة على الفريق
+  - type: dropdown
+    id: level
+    attributes:
+      label: 📍 مستواي الحين
+      options:
+        - "🥉 مبتدئ"
+        - "🥈 أطبّق"
+        - "🥇 أتقنها"
